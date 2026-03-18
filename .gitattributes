@@ -1,0 +1,8 @@
+# https://docs.github.com/en/get-started/git-basics/configuring-git-to-handle-line-endings
+* text=auto
+*.md text eol=lf
+*.ts text eol=lf
+*.cpp text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf

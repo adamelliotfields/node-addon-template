@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "biomejs.biome",
+    "ms-vscode.cpptools",
+    "twxs.cmake",
+    "typescriptteam.native-preview"
+  ],
+  "unwantedRecommendations": ["ms-vscode.cmake-tools", "ms-vscode.makefile-tools"]
+}
